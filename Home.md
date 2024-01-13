@@ -5,3 +5,5 @@ Welcome to the serflings wiki!
 [MacOS](https://github.com/nicymike/serflings/wiki/MacOS)
 
 [Misc](https://github.com/nicymike/serflings/wiki/Misc)
+
+[Multiplayer](https://github.com/nicymike/serflings/wiki/Multiplayer)
