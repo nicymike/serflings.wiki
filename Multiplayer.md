@@ -3,6 +3,7 @@ Game runs on port `10596`.
 After making proper connection config the game runs perfectly fine in multiplayer over the internet.
 
 computer A - host (creates a game)
+
 computer B - client (joins a game created by host)
 
 - check IP address of computer A (google: "what is my ip")
