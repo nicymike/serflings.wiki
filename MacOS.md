@@ -11,7 +11,7 @@ To get the game to start you need one file from the original settlers 1 game bec
 
 - install brew if you don't have it yet -> https://brew.sh
 - in terminal -> `brew install wine-stable`
-- download and unzip Serflings -> https://www.simpleguide.net/sg/serflings.jsf
+- download and unzip Serflings (Windows 64Bit ZIP) -> https://www.simpleguide.net/sg/serflings.jsf
 - copy SPAE.PA to same Serflings folder as `serflings.exe` file
 - run via Mac UI (right click on `serflings.exe` - run with wine)
 - allow all files to run via macOS security settings (a lot of clicking) - or allow for folder (see below)
