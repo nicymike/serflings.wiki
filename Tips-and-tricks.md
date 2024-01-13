@@ -1,4 +1,32 @@
-Gold# 
+#Soldier promotion
+
+Knights are being promoted if they are inside the castle, any stock or any military building.
+
+Approximately every 60 seconds, on default game speed, a random number will be generated to determine the chance for the promotion of a single knight. If the chance is high enough, the promotion will be done. This is done separately for every knight with its own random number.
+
+The chances for the individual grades of a knight sitting inside a stock or the castle are as follows (65535 is the range for every random number in settlers 1):
+
+```
+1: 4000 / 65535 = 6.1%
+2: 2000 / 65535 = 3.1%
+3: 1000 / 65535 = 1.5%
+4: 500 / 65535 = 0.76%
+5: Final Grade, no promotion
+```
+
+So for stocks or the castle the chances are calculated by using the numbers 4000, 2000, 1000 and 500. Stocks and the castle provide the biggest chances for promotion.
+
+The numbers for the military buildings are:
+
+```
+garrison: 2000, 1000, 500, 250 (half of stock/castle)
+watch tower: 1000, 500, 250, 125 (half of garrison)
+guard room: 250, 125, 62, 31 (quarter of watch tower)
+```
+
+As you can see it is possible for a knight to be promoted in military buildings. However the chances are heavily dropping for guard rooms. The knight exchange remains the preferred way to get higher grades near the border.
+
+#Gold
 
 Gold has impact of soldiers motivation, it has nothing to do with rank promotion.
 
