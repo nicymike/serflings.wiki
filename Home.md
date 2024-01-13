@@ -1,7 +1,7 @@
 Welcome to the serflings wiki!
 
-[Game manual](https://www.oldgames.sk/downloads/oldgames/strategy/Settlers/Docs/manual-settlers-1993.pdf)
+[Manual Settlers 1993](https://www.oldgames.sk/downloads/oldgames/strategy/Settlers/Docs/manual-settlers-1993.pdf)
 
-[Tips and tricks](https://github.com/nicymike/serflings/wiki/Tips-and-tricks)
+[MacOS](https://github.com/nicymike/serflings/wiki/MacOS)
 
-[Run on MacOS](https://github.com/nicymike/serflings/wiki/MacOS)
+[Misc](https://github.com/nicymike/serflings/wiki/Misc)
