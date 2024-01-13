@@ -1,4 +1,4 @@
-#Soldier promotion
+# Soldier promotion
 
 Knights are being promoted if they are inside the castle, any stock or any military building.
 
@@ -26,7 +26,7 @@ guard room: 250, 125, 62, 31 (quarter of watch tower)
 
 As you can see it is possible for a knight to be promoted in military buildings. However the chances are heavily dropping for guard rooms. The knight exchange remains the preferred way to get higher grades near the border.
 
-#Gold
+# Gold
 
 Gold has impact of soldiers motivation, it has nothing to do with rank promotion.
 
