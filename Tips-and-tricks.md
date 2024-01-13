@@ -73,3 +73,12 @@ There is however a second thing that will have an effect on motivation: Defeatin
 If you loose your castle your motivation will drop by approximately 25% and if you defeat a castle your motivation will increase by approximately 25%. This means if you destroy the castle of one of your opponents your motivation will increase by 25% and the motivation of your opponent will drop by 25%.
 
 But remember: Knights on their own territory will always have a fixed motivation of 100%. 
+
+# Mining
+
+The mine is working like this:
+
+- Search for a random position
+- Check for resource
+- Repeat four times
+- If nothing was found, reduce percentage and send message if zero
