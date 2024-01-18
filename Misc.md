@@ -90,3 +90,10 @@ The game does some complicated stuff if a building needs something.
 Settlers are requested directly by the building. If a building needs a settler it searches for stocks near and checks if the stock can provide the settler. If everything is fine the settler is sent to the building.
 
 Goods are not requested by the building. The building just marks itself as "I need good type [X]". The stocks (castle is also considered a stock) search for buildings around which need goods and will send them. But: Every stock has an outgoing queue of two goods. If the queue is full the stock stops searching for buildings.
+
+# Localize buildings
+
+* Open map
+* Special-Click on the building icon beneath the map
+* Select desired building
+* Voila! Only this type of building is shown on the map.
