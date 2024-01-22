@@ -83,7 +83,21 @@ The mine is working like this:
 - Repeat four times
 - If nothing was found, reduce percentage and send message if zero
 
-# Distribution
+Numbers and distribution of mining resource units:
+
+- Every potential mining spot has random amount of resource units of one (and only one) resource type, ranging from 0 to 31
+- Geologist's markings reflect above value in following ranges:
+```
+0 resource units - blank marker
+1-11 resource units - small marker
+12-31 resource units - large marker
+```
+
+Also worth noting:
+
+The information on a single spot for available ground resources and the data about a possible building or flag do share the same memory area. The game solves this by distributing the resources to the surrounding spots if you place a building or a flag in the mountains. For this to work the surrounding spots must either be empty or must be of the same type and the amount must must be lower than 31. If there are resources left that can not be distributed they will be lost. This means you should not place too many flags or mines on a mountain. You can validate this by sending a geologist, place a flag on a positive resource sign, remove the flag and send a geologist again. The spot of the former flag will now be empty.
+
+# Distribution of goods
 
 The game does some complicated stuff if a building needs something.
 
