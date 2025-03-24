@@ -114,6 +114,6 @@ Goods are not requested by the building. The building just marks itself as "I ne
 
 # Ground analysis
 
-The AI has some access to resources before placing the castle. After that it just relies on geologists.
+The AI has some access to resource locations before placing the castle. After that it just relies on geologists.
 
 The ground analysis (before placing a castle) is using the center of your current view and not any selection you made. In Serflings this is shown by moving the cursor to the spot in question. The calculation uses 24 circles around the spot but also adds some rating which depends on the distance to the spot.
