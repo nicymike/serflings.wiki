@@ -1,3 +1,7 @@
+You can play the game on MacOS via a dedicated Mac GUI - this is the recommended and easy option.
+
+It is also possible to run the game using WINE.
+
 # Serflings Mac GUI
 
 A user-friendly GUI especially for MacOS.
