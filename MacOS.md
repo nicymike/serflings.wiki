@@ -1,3 +1,11 @@
+# Serflings Mac GUI
+
+A user-friendly GUI especially for MacOS.
+
+https://www.sl-soft.de/en/serflings-gui/
+
+# WINE
+
 Game can run in MacOS with Wine. Tested with:
 
 ```
