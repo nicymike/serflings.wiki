@@ -26,7 +26,7 @@ guard room: 250, 125, 62, 31 (quarter of watch tower)
 
 As you can see it is possible for a knight to be promoted in military buildings. However the chances are heavily dropping for guard rooms. The knight exchange remains the preferred way to get higher grades near the border.
 
-# Gold
+# Gold and Attacking
 
 Gold has impact of soldiers motivation, it has nothing to do with rank promotion.
 
